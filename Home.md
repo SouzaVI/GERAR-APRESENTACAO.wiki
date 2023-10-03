@@ -26,7 +26,7 @@ https://github.com/SouzaVI/GERAR-APRESENTACAO/assets/98165012/b412de79-ab00-413d
 O plugin foi criado especificamente para o QGIS 3.28 e versões posteriores. Cada aspecto da interface, funcionalidades e demais recursos foi meticulosamente projetado para efetivamente melhorar o processo de criação de mapas.
 
 ### 3.1 Pré - Requisitos
-#### 3.1.0 Caminho de pastas
+   #### 3.1.1 Caminho de pastas
 No disco C:/, é necessário criar as seguintes pastas:
 
 Disco C:
