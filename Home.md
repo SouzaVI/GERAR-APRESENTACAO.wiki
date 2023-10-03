@@ -15,3 +15,7 @@ Essa inovação não apenas simplifica o processo de criação de mapas de ferti
 A manipulação e identificação dos talhões e hectares em sua geometria correspondente é um processo que pode ser bastante demorado, especialmente quando lidamos com perímetros extensos. Isso não apenas torna a tarefa complexa, mas também consome uma quantidade significativa de tempo.
 
 https://github.com/SouzaVI/GERAR-APRESENTACAO/assets/98165012/51d47028-56c9-4bd2-af8e-86a2ae0d27d8
+
+### 2.2 Copiar e Colar Mapas no PowerPoint
+
+A repetição do processo de copiar e colar cada mapa de fertilidade apresenta diversas desvantagens. Isso pode levar a erros de alinhamento das imagens, falta de padronização entre os mapas, potenciais enganos de digitação e, além disso, consome considerável tempo na execução das etapas de cópia, colagem, inserção de médias, organização dos mapas por atributos e profundidade.
