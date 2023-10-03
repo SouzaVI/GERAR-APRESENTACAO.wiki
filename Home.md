@@ -19,3 +19,6 @@ https://github.com/SouzaVI/GERAR-APRESENTACAO/assets/98165012/51d47028-56c9-4bd2
 ### 2.2 Copiar e Colar Mapas no PowerPoint
 
 A repetição do processo de copiar e colar cada mapa de fertilidade apresenta diversas desvantagens. Isso pode levar a erros de alinhamento das imagens, falta de padronização entre os mapas, potenciais enganos de digitação e, além disso, consome considerável tempo na execução das etapas de cópia, colagem, inserção de médias, organização dos mapas por atributos e profundidade.
+
+https://github.com/SouzaVI/GERAR-APRESENTACAO/assets/98165012/b412de79-ab00-413d-9e28-e92ff253208d
+
