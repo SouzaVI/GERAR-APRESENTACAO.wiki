@@ -11,7 +11,7 @@ Entretanto, a integração eficaz do formato *DTU em apresentações de PowerPoi
 Essa inovação não apenas simplifica o processo de criação de mapas de fertilidade, mas também amplia as possibilidades de comunicação visual no âmbito da agricultura. A seguir, exploraremos detalhadamente como esse plugin  opera e como ele pode ser utilizado para aprimorar a forma como os usuários apresentam seus dados de fertilidade do solo de maneira eficaz.
 
 ## 2. PROBLEMÁTICAS NA UTILIZAÇÃO DO SST (_FarmCrawler_) PARA ELABORAÇÃO DE MAPA DE FERTILIDADE
-### 2.1 Organização dos Nomes de Talhão e Hectares
+### 2.1 Organização dos Nomes de Talhões e Hectares
 A manipulação e identificação dos talhões e hectares em sua geometria correspondente é um processo que pode ser bastante demorado, especialmente quando lidamos com perímetros extensos. Isso não apenas torna a tarefa complexa, mas também consome uma quantidade significativa de tempo.
 
 https://github.com/SouzaVI/GERAR-APRESENTACAO/assets/98165012/2fb7e2df-3d51-4f21-9f82-9a92b769dbb4
