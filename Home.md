@@ -50,6 +50,7 @@ No qgis ir em complementos  e instale a partir de um zip a versão do plug in ma
 
 #### 3.2 Apresentação da tela
 Após a instalação do plug-in, você o encontrará na barra de ferramentas, onde seu ícone é semelhante ao do PowerPoint. Se você não visualizar o ícone, pode ser necessário habilitar o plug-in. Para fazer isso, vá até a seção de complementos, selecione "Gerenciar e instalar complementos", vá para a guia "Instalados" e ative o plug-in chamado **Gerar Apresentação**.
+![Imagem3](https://github.com/SouzaVI/GERAR-APRESENTACAO/assets/98165012/06feca9f-3aaf-4398-8e60-16bcf46343ad)
 
 
 
