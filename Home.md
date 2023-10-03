@@ -27,9 +27,14 @@ O plugin foi criado especificamente para o QGIS 3.28 e versões posteriores. Cad
 
 ### 3.1 Pré - Requisitos
 No disco C:/, é necessário criar as seguintes pastas:
+
 Disco C:
-> |- geoprocessamento
->     |- estilos
->     |- FERTILIDADE  
+
+ `1. geoprocessamento`
+
+  `1.1 estilos`
+
+  `1.2 FERTILIDADE `
+
 Na pasta estilos  serão armazenados arquivos QML com estilos pré-definidos para cada atributo de fertilidade.     
 
