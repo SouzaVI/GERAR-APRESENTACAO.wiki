@@ -26,6 +26,7 @@ https://github.com/SouzaVI/GERAR-APRESENTACAO/assets/98165012/b412de79-ab00-413d
 O plugin foi criado especificamente para o QGIS 3.28 e versões posteriores. Cada aspecto da interface, funcionalidades e demais recursos foi meticulosamente projetado para efetivamente melhorar o processo de criação de mapas.
 
 ### 3.1 Pré - Requisitos
+#### 3.1 Caminho de pastas
 No disco C:/, é necessário criar as seguintes pastas:
 
 Disco C:
@@ -36,5 +37,18 @@ Disco C:
 
   `1.2 FERTILIDADE `
 
-Na pasta estilos  serão armazenados arquivos QML com estilos pré-definidos para cada atributo de fertilidade.     
+Na pasta estilos  serão armazenados arquivos QML com estilos pré-definidos para cada atributo de fertilidade.   
+
+#### 3.1 Instalação das dependências e instalação do Plugin no Qgis
+No ambiente OSgeo4W instale os seguintes pacotes:
+
+`python -m pip install python-pptx`
+
+`python -m pip install dbfread`
+
+No qgis ir em complementos ->
+
+#### 3.2 Apresentação da tela
+
+
 
