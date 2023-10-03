@@ -14,9 +14,4 @@ Essa inovação não apenas simplifica o processo de criação de mapas de ferti
 ### 2.1 Organização dos Nomes de Talhão e Hectares
 A manipulação e identificação dos talhões e hectares em sua geometria correspondente é um processo que pode ser bastante demorado, especialmente quando lidamos com perímetros extensos. Isso não apenas torna a tarefa complexa, mas também consome uma quantidade significativa de tempo.
 
-
-***
-
-
-
-***
+/assets/problema 1.mp4
