@@ -46,7 +46,7 @@ No ambiente OSgeo4W instale os seguintes pacotes:
 
 `python -m pip install dbfread`
 
-No qgis ir em complementos ->
+No qgis ir em complementos  e instale a partir de um zip a versão do plug in mais atualizada 
 
 #### 3.2 Apresentação da tela
 
