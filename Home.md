@@ -10,7 +10,7 @@ Entretanto, a integração eficaz do formato *DTU em apresentações de PowerPoi
 
 Essa inovação não apenas simplifica o processo de criação de mapas de fertilidade, mas também amplia as possibilidades de comunicação visual no âmbito da agricultura. A seguir, exploraremos detalhadamente como esse plugin  opera e como ele pode ser utilizado para aprimorar a forma como os usuários apresentam seus dados de fertilidade do solo de maneira eficaz.
 
-## 2. PROBLEMÁTICAS NA UTILIZAÇÃO DO SST (_FarmCrawler_) PARA ELABORAÇÃO DE MAPA DE FERTILIDADE
+## 2. DESAFIOS NA APLICAÇÃO do _FarmCrawler_ NA CRIAÇÃO DE MAPAS DE FERTILIDADE
 ### 2.1 Organização dos Nomes de Talhões e Hectares
 A manipulação e identificação dos talhões e hectares em sua geometria correspondente é um processo que pode ser bastante demorado, especialmente quando lidamos com perímetros extensos. Isso não apenas torna a tarefa complexa, mas também consome uma quantidade significativa de tempo.
 
@@ -21,4 +21,15 @@ https://github.com/SouzaVI/GERAR-APRESENTACAO/assets/98165012/2fb7e2df-3d51-4f21
 A repetição do processo de copiar e colar cada mapa de fertilidade apresenta diversas desvantagens. Isso pode levar a erros de alinhamento das imagens, falta de padronização entre os mapas, potenciais enganos de digitação e, além disso, consome considerável tempo na execução das etapas de cópia, colagem, inserção de médias, organização dos mapas por atributos e profundidade.
 
 https://github.com/SouzaVI/GERAR-APRESENTACAO/assets/98165012/b412de79-ab00-413d-9e28-e92ff253208d
+
+## 3. USO DO PLUG IN LAYOUT (GERAR APRESENTAÇÃO) PARA OTIMIZAÇÃO DO PROCESSO DE ELABORAÇÃO DE MAPAS DE FERTILIDADE
+O plugin foi criado especificamente para o QGIS 3.28 e versões posteriores. Cada aspecto da interface, funcionalidades e demais recursos foi meticulosamente projetado para efetivamente melhorar o processo de criação de mapas.
+
+### 3.1 Pré - Requisitos
+No disco C:/, é necessário criar as seguintes pastas:
+Disco C:
+> |- geoprocessamento
+>     |- estilos
+>     |- FERTILIDADE  
+Na pasta estilos  serão armazenados arquivos QML com estilos pré-definidos para cada atributo de fertilidade.     
 
