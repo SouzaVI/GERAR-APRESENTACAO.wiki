@@ -12,6 +12,7 @@ Essa inovação não apenas simplifica o processo de criação de mapas de ferti
 
 ## 2. DESAFIOS NA APLICAÇÃO do _FarmCrawler_ NA CRIAÇÃO DE MAPAS DE FERTILIDADE
 ### 2.1 Organização dos Nomes de Talhões e Hectares
+
 A manipulação e identificação dos talhões e hectares em sua geometria correspondente é um processo que pode ser bastante demorado, especialmente quando lidamos com perímetros extensos. Isso não apenas torna a tarefa complexa, mas também consome uma quantidade significativa de tempo.
 
 https://github.com/SouzaVI/GERAR-APRESENTACAO/assets/98165012/2fb7e2df-3d51-4f21-9f82-9a92b769dbb4
@@ -55,18 +56,22 @@ Após a instalação do plug-in, você o encontrará na barra de ferramentas, on
 
 A tela foi projetada com o objetivo de acompanhar e facilitar o fluxo de trabalho necessário para o sucesso da produção final. Ela desempenha um papel crucial em garantir que todas as etapas essenciais sejam seguidas de forma organizada e eficiente, contribuindo assim para a obtenção do produto final com êxito.
 
-1. **A função descompactará o arquivo DTU na pasta FERTILIDADE, organizando os arquivos descompactados em uma subpasta com o nome do cliente, todos dentro da mesma pasta.**
+> **1.A função descompactará o arquivo DTU na pasta FERTILIDADE, organizando os arquivos descompactados em uma subpasta com o nome do cliente, todos dentro da mesma pasta.**
 
-2. Após a descompactação do DTU, o usuário deverá selecionar a pasta descompactada
+> **2. Após a descompactação do DTU, o usuário deverá selecionar a pasta descompactada.**
 
-3. O processo de elaboração do layout de impressão dentro do QGIS começa com a necessidade do usuário de organizar a disposição dos nomes dos talhões e hectares. Essa etapa é absolutamente crucial e requer atenção, pois servirá como base para as etapas subsequentes do processo.
+> **3. O processo de elaboração do layout de impressão dentro do QGIS começa com a necessidade do usuário de organizar a disposição dos nomes dos talhões e hectares. Essa etapa é absolutamente crucial e requer atenção, pois servirá como base para as etapas subsequentes do processo.**
 
-4. Durante esta fase, será criado um projeto individual para cada atributo de fertilidade identificado na pasta descompactada. Esses projetos serão armazenados na mesma pasta, com o propósito de simplificar qualquer modificação que possa ser necessária em um atributo específico.
+> **4. Durante esta fase, será criado um projeto individual para cada atributo de fertilidade identificado na pasta descompactada. Esses projetos serão armazenados na mesma pasta, com o propósito de simplificar qualquer modificação que possa ser necessária em um atributo específico.**
 
-5. A função é responsável em exportar os layout de impressão de cada projeto em formato PNG
+> **5. A função é responsável em exportar os layout de impressão de cada projeto em formato PNG**
 
+> **6. 7. e 8 Lista de verificação, na qual em cada item você deve escolher apenas uma das opções disponíveis.**
 
-![Imagem4](https://github.com/SouzaVI/GERAR-APRESENTACAO/assets/98165012/b835190b-c761-4582-ab6b-d98332cd65e7)
+> **9. A função tem a responsabilidade de extrair as imagens anexadas ao modelo de apresentação especificado, incorporando também as médias dos atributos em cada página do slide.**
+
+![Imagem5](https://github.com/SouzaVI/GERAR-APRESENTACAO/assets/98165012/360751a4-ab3d-404e-b987-09a4bb1e596b)
+
 
 
 
