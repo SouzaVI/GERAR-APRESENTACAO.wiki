@@ -72,6 +72,14 @@ A tela foi projetada com o objetivo de acompanhar e facilitar o fluxo de trabalh
 
 ![Imagem5](https://github.com/SouzaVI/GERAR-APRESENTACAO/assets/98165012/360751a4-ab3d-404e-b987-09a4bb1e596b)
 
+### 3.3 Instruções em vídeo
+
+#### 3.3.1 Caminho de pastas e instalação dos pré- requisitos
+
+
+
+
+
 
 
 
