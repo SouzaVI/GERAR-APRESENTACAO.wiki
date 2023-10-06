@@ -83,7 +83,9 @@ https://github.com/SouzaVI/GERAR-APRESENTACAO/assets/98165012/1914521e-9d61-4cf5
 
 https://github.com/SouzaVI/GERAR-APRESENTACAO/assets/98165012/7104ab97-bb4a-4c9c-a5a2-6a0be88b7f81
 
+#### 3.3.3 Alteração no projeto
 
+Vamos considerar uma situação em que você precise modificar algum atributo ou o layout de um projeto relacionado à fertilidade. Nesse caso, siga os passos apresentados no vídeo abaixo.
 
 
 
