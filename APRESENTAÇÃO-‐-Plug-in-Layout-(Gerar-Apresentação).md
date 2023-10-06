@@ -79,6 +79,11 @@ A tela foi projetada com o objetivo de acompanhar e facilitar o fluxo de trabalh
 https://github.com/SouzaVI/GERAR-APRESENTACAO/assets/98165012/1914521e-9d61-4cf5-b8d2-91e945f28b54
 
 
+#### 3.3.2 Usando o plug in
+
+https://github.com/SouzaVI/GERAR-APRESENTACAO/assets/98165012/7104ab97-bb4a-4c9c-a5a2-6a0be88b7f81
+
+
 
 
 
