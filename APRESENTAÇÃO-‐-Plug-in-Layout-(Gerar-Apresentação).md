@@ -91,7 +91,9 @@ https://github.com/SouzaVI/GERAR-APRESENTACAO/assets/98165012/d1b7df09-1f09-4669
 
 **OBSERVAÇÕES: Se você precisar fazer modificações no layout principal, como alterar a posição dos nomes dos talhões, hectares ou o tamanho do mapa no layout. Lembre-se de que você já gerou o layout anteriormente, então, neste caso, você só precisa editar o layout já criado (projeto salvo dentro das pasta, como LAYOUT), salvar as alterações e, em seguida, seguir o procedimento padrão  (ver no tópico anterior 3.3.2 em 0:32 s).**
 
+### 3.4 Casos Particulares
 
+Em situações em que o DTU apresente dois padrões (Abertura e Lavoura) com uma profundidade comum de 20 a 40 cm, é essencial exportar DTUs separadamente para cada padrão. Isso se justifica pelo fato de que, ao descompactar o DTU de 20 a 40 cm, ele será duplicado no projeto, resultando em sobreposições de atributos de fertilidade na visualização final.
 
 
 
