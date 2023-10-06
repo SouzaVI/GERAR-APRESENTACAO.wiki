@@ -89,7 +89,7 @@ Vamos considerar uma situação em que você precise modificar algum atributo ou
 
 https://github.com/SouzaVI/GERAR-APRESENTACAO/assets/98165012/d1b7df09-1f09-4669-9517-c7e42c472840
 
-**OBSERVAÇÕES: Se você precisar fazer modificações no layout principal, como alterar a posição dos nomes dos talhões, hectares ou o tamanho do mapa no layout, siga o procedimento a partir da função 3: "Gerar Projeto". Lembre-se de que você já gerou o layout anteriormente, então, neste caso, você só precisa editar o layout já criado, salvar as alterações e, em seguida, seguir o procedimento padrão  (ver no tópico anterior 3.3.2 em 2:30 min).**
+**OBSERVAÇÕES: Se você precisar fazer modificações no layout principal, como alterar a posição dos nomes dos talhões, hectares ou o tamanho do mapa no layout. Lembre-se de que você já gerou o layout anteriormente, então, neste caso, você só precisa editar o layout já criado (projeto salvo dentro das pasta, como LAYOUT), salvar as alterações e, em seguida, seguir o procedimento padrão  (ver no tópico anterior 3.3.2 em 0:32 s).**
 
 
 
